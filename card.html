@@ -1,0 +1,81 @@
+<html>
+<head>
+<title>Flash card</title>
+</head>
+<body>
+<div class="container">
+<div class="card">
+<div class="front">
+what is html?
+</div>
+<div class="back">
+html is used to create web pages
+</div>
+</div>
+</div>
+</body>
+<style>
+body{
+justify-content:center;
+background-color:lightblue;
+align-items:center;
+display:flex;
+}
+.card{
+width:250px;
+height:150px;
+border-radius:4px;
+padding:10px;
+}
+.front,.back{
+width:250px;
+height:100vh;
+border-radius:4px;
+padding:10px;
+justify-content:center;
+align-items:center;
+display:flex;
+font-size:20px;
+}
+.front{
+background-color:lightgray;
+}
+
+.back{
+background-color:peachpuff;
+}
+
+.back{
+display:none;
+}
+
+.card:hover .front{
+display:none;
+}
+.card:hover .back{
+display:flex;
+}
+</style>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</html>
